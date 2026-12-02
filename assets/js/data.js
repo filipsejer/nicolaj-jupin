@@ -117,7 +117,7 @@ window.PIECES = [
     id: "udsavet-ring",
     type: "Ringe",
     title: "Gennembrudt ring",
-    date: "2026-04",
+    date: "2025-10",
     metal: "Sølv",
     techniques: ["Udsavning"],
     featured: false,
